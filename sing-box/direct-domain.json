@@ -3,6 +3,7 @@
   "rules": [
     {
       "domain": [
+        "invite.linuxdo.org",
         "rybbit.com",
         "plausible.io",
         "umami.is",
