@@ -22,6 +22,10 @@
             "a.lmfml.com"
           ],
           "domain": [
+            "swetrix-api.lmfml.com", 
+            "umami.lmfml.com", 
+            "rybbit.lmfml.com", 
+            "twilight.lmfml.com",
             "bookmarks.lmfml.com",
             "hs.lmfml.com",
             "hss.lmfml.com",
